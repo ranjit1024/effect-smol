@@ -1,0 +1,35 @@
+{
+  "name": "@effect/platform-cloudflare",
+  "version": "0.0.1",
+  "description": "Cloudflare Workers support for @effect/platform",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Effect-TS/effect-smol.git",
+    "directory": "packages/platform-cloudflare"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./CfHttpServer": {
+      "import": "./dist/CfHttpServer.js",
+      "types": "./dist/CfHttpServer.d.ts"
+    },
+    "./CfKeyValueStore": {
+      "import": "./dist/CfKeyValueStore.js",
+      "types": "./dist/CfKeyValueStore.d.ts"
+    }
+  },
+  "peerDependencies": {
+    "effect": "^4.0.0-beta"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
